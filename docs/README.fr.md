@@ -1,10 +1,10 @@
 # AI Learning Path
 
-Site pédagogique statique en français, basé sur la présentation de training IA fournie (édition octobre 2026). Identité indépendante, sans marque d’entreprise. Le support détaillé reste en anglais.
+Site pédagogique statique pour les Business Analysts, basé sur la présentation de training IA fournie (édition octobre 2026). Le site s’ouvre en anglais par défaut ; le français, le chinois simplifié, le hindi et l’espagnol sont aussi disponibles. [Ouvrir le parcours en français](https://mativ117.github.io/ia_learning/?lang=fr) · [Documentation principale en anglais](../README.md). Identité indépendante, sans marque d’entreprise. Le support détaillé reste en anglais. Les sections suivantes conservent aussi le contexte des versions précédentes.
 
 ## Démarrer
 
-`npm run dev` puis ouvrir http://localhost:3000. Python 3 suffit ; aucune installation de dépendances n’est requise. Ne pas ouvrir directement index.html : les modules JavaScript et le chargement JSON nécessitent HTTP.
+`npm run dev` nécessite npm et Python 3. Avec Python 3 seul, lancer `python3 -m http.server 3000 --bind 127.0.0.1`, puis ouvrir http://localhost:3000. Aucune installation de dépendances n’est requise. Ne pas ouvrir directement index.html : les modules JavaScript et le chargement JSON nécessitent HTTP.
 
 ## Publier sur GitHub Pages
 

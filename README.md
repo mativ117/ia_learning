@@ -8,7 +8,7 @@ An interactive AI learning journey for Business Analysts. The main site is **Eng
 npm run dev
 ```
 
-Open http://localhost:3000. Python 3 is required; there are no runtime npm dependencies or paid APIs. Use HTTP rather than opening `index.html` directly, because JavaScript modules and JSON files are fetched.
+Open http://localhost:3000. The npm command requires npm and Python 3. With Python 3 alone, run `python3 -m http.server 3000 --bind 127.0.0.1` instead. There are no runtime npm dependencies or paid APIs. Use HTTP rather than opening `index.html` directly, because JavaScript modules and JSON files are fetched.
 
 ## Language pages
 
@@ -44,7 +44,7 @@ Secondary text, instructions and form labels use larger sizes and brighter colou
 
 ## Visuals and motion
 
-The circuit signal, mission icons, interactive borders and completion feedback use lightweight SVG and CSS. There is no audio, timer or penalty for mistakes. The header motion control respects the operating system's reduced-motion setting initially; users can explicitly override it. The preference is saved locally. Narrow layouts retain the language selector and motion control.
+The circuit signal, mission icons, interactive borders and completion feedback use lightweight SVG and CSS. There is no audio, timer or penalty for mistakes. The header motion control starts with reduced motion when requested by the operating system or saved in this browser. Users can change it for the current page. After reloading or changing language, an operating-system request for reduced motion takes precedence over a previous choice to enable animations. Narrow layouts retain the language selector and motion control.
 
 Google Fonts provides optional typography, including Chinese and Devanagari support. System fonts are fallbacks. Fonts and external references require connectivity; there is no AI inference request or automatic translation-service request.
 
